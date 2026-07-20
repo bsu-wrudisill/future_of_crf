@@ -1,0 +1,260 @@
+\documentclass[fleqn,10pt]{wlscirep}
+\usepackage[utf8]{inputenc}
+\usepackage[T1]{fontenc}
+\usepackage{xcolor}
+\usepackage{xspace}
+\newcommand{\todo}[1]{\textcolor{blue}{#1}}
+\newcommand{\meta}[1]{\textcolor{red}{#1}}
+\newcommand{\wmsq}{W$\cdot$m$^{-2}$ }
+
+\title{Runoff is increasingly sensitive to clouds as mountain snow declines}
+
+\author[1,*]{William Rudisill}
+\author[1]{Dan Feldman}
+\author[1,2,+]{x}
+\author[2,+]{y}
+\affil[1]{Affiliation, department, city, postcode, country}
+\affil[2]{Affiliation, department, city, postcode, country}
+
+\affil[*]{corresponding.author@email.example}
+
+\affil[+]{these authors contributed equally to this work}
+
+%\keywords{Keyword1, Keyword2, Keyword3}
+
+\begin{abstract}
+Abstract
+\end{abstract}
+\begin{document}
+
+\flushbottom
+\maketitle
+% * <john.hammersley@gmail.com> 2015-02-09T12:07:31.197Z:
+%
+%  Click the title above to edit the author information and abstract
+%
+\thispagestyle{empty}
+
+
+\section*{Introduction}
+
+% mountains are important for water 
+While mountains occupy a relatively small percentage of land area \cite{Snethlage2022-bw}, snowmelt from these regions contributes disproportionally to runoff and groundwater recharge \cite{Viviroli2007-iy, Huss2011-zy}, serving upwards of 1.2-1.9 billion people globally \cite{Barnett2005-wv, Immerzeel2020-mq}.
+Snowmelt runoff is even more important in semi-arid regions downstream of mountains \cite{Huss2011-zy} such as the western USA, where over 70 million people rely on water from snowmelt \cite{Li2017-dj}.
+The Upper Colorado River Basin (UCRB) alone has historically generated upwards of 4.2 GW of hydropower and supplies agricultural water for 40 million residents of the southwest.
+Reservoir infrastructure \cite{Dettinger2015-tr} and water rights allocations (CITE) were implemented using with historical climate patterns, as well as the snow monitoring \cite{Serreze1999-as} networks and seasonal water supply forecast infrastructure (CITE) used to manage these water systems.
+As a consequence, these systems are becoming increasingly unpredictable with climate change \cite{Cowherd2024-zm, Livneh2020-jk, Pagano2004-xp}, threatening energy and agricultural sectors and requiring enhanced modeling and observational capacities to meet these challenges.
+
+% water balance and energy
+Hydrologic mass-balance requires that runoff emerges from the balance between atmospheric water supply (precipitation in the form of rain and/or snow), atmospheric demand (evapotranspiration from plants, bare soil, or sublimation directly from snow), and changes in terrestrial water storage (permenant snow and ice, plant-water, soil moisture and groundwater).
+Among the most robust, scale-independent predictions of the hydrologic sciences -- the Budyko hypothesis  -- shows that in the absence of long-term storage changes, runoff nonlinearly decreases as a function of aridity ($\phi$), defined as the ratio of demand relative to supply.
+Atmospheric demand is fundamentally related to the net radiative energy-available at the land surface (Rnet) available for converting water/ice into vapor \cite{Roderick2014-ik}, though it is accepted that a complete model necessitates considering the atmospheric vapor pressure deficit and vegetation stomatal controls on the soil-plant-atmospheric continuum \cite{Milly2016-rs, Sheffield2012-ku, Allen1998-vt}, which, at the landscape scale, have coevolved with climate and to account for the sub-annual asynchrony of water supply and demand \cite{Gentine2012-gn}.
+
+% snow and hot drouight 
+While the supply side of the mid-latitude water cycle is changing through trends towards hadley-cell expansion, poleward shifts in storm tracks \cite{Yin2005-sm}, warming temperatures yielding declining fractions of snow \cite{Siirila-Woodburn2021-vd} and total snow water storage \cite{Hale2023-kx}, recent work has highlighted the role of enhanced atmospheric water demand driving runoff declines in the western US \cite{Das2011-zo}.
+Atmospheric demand is a strong driver in many systems —-- in the UCRB, annual streamflow represents 15-20\% of annual precipitation \cite{Overpeck2020-sg} and the majority of the residual leaves as ET. 
+Observed or proposed mechanisms include temperature-driven vegetation/groundwater interactions enhancing water loss despite direct CO2 effects on water use efficiency \cite{stone2026, Bass2023-gk}, reductions in snow-albedo feedback \cite{Milly2020-nk}, and reductions in Springitme clouds \cite{Hogan2024-wa}. 
+
+% Norris2016-dh
+% and declining groundwater availability \cite{Carroll2024-bf},
+% what goversn rnet 
+Previous work has highlighted that $R_{net}$ is a better predictor of UCRB drying \cite{Milly2020-nk} than temperature alone, and that snow-mediated increases in $R_{net}$ are enhancing evaporative demand.
+However, focusing only on the land-driven variability in Rnet ignores the coevoliution of Rnet with Earth's second-most reflective material --- clouds.
+To date, few studies have considered the joint-interactions between cloud radiative effects and declining snowcover \cite{Siirila-Woodburn2021-vd, Notarnicola2020-eo} on the competing effects of water supply and demand driving aridity.
+Clouds influence water supply by precipitating rain or snow, and influence water demand by altering Rnet at the land surface.
+When viewed from above, clouds are spectrally similar \cite{Platnick2001-mp, Stillinger2019-gj} to underlying snowpacks due to their similar optical properties (supercooled liquid water or ice in the case of clouds, and ice and liquid water in the case of snowpacks, respectively).
+Globally speaking, clouds yield an average 18-20 \wmsq cooling effect \cite{Dessler2010-bg} dominated by the cloud-albedo mechanism.
+But at the same time, clouds radiate nearly as a blackbody at their temperature, and this greenhouse effect --- mediated by column water vapor, solar zenith angle, and cloud optical properties -- can outweigh the cloud-albedo effect, yielding clouds increasing Rnet at the land surface.
+Once considered a "paradox" \cite{Ambach1974-jp}, this effect is well-known over high-albedo snow and ice surfaces in the arctic \cite{Shupe2004-kl, Cox2015-qo} and in mid-latitude snow environments such as the UCRB \cite{Conway2015-oo, Rudisill2025-cx}.
+Like SAF, clouds are generally expected to amplify warming (a positive feedback) through
+cloud-amount feedbacks, cloud-altitude feedbacks, cloud opacity feedbacks (related to changes in cloud phase, size, and droplet-number) \cite{Zelinka2017-zi}.
+
+% goals
+Recent work has highlighted trends towards reduced spring clouds in the UCRB \cite{Hogan2024-wa} enhancing PET over the observational record, as well as a clear snow-albedo control on the net-radiative effect of clouds \cite{Rudisill2025-cx} based on ARM observation data \cite{Mather2013-zz} in the headwaters of the Upper Colorado River. 
+The aim of this study is to examine historical and future changes in cloud properties and snow-mediated land albedo on aridity and runoff in the western USA, enabled by recent intensive field observation campaigns \cite{Feldman2023-gp} and high-resolution downscaled GCM models constrained by parsimonious machine learning techniques.
+\section*{Results and Discussion}
+
+% Cloud fraction declines in the mid latitudes 
+Models and observations show trends towards declining $f_c$ and cloud albedo in the mid-latitudes \cite{Norris2016-dh}.
+Rising cloud-top heights are also predicted at all latitudes \cite{Norris2016-dh}.
+
+% different estimates of temperature sensitivity 
+
+
+\section*{Methods}
+\subsection*{ARM Data}
+We use data from the US Department of Energy Surface Atmosphere Integrated Field Lab (SAIL) field campaign \cite{Feldman2023-gp}, located near Crested Butte, Colorado.
+SAIL was a deployment of the ARM AMF2 mobile facility and collected information about clouds, aerosols, surface energy fluxes, and the lower atmosphere from September 2021 to June of 2023.
+
+
+\subsection*{Models}
+We use a 9km grid spacing, 10-member ensemble of dynamically downscaled GCMs under the SSP3-7.0 emissions scenario from the WUS-D3 dataset \cite{Rahimi2023-xc}. 
+WUS-D3 has been extensively vetted in other snow water resource applications \cite{Cowherd2024-zm} and is based on the Weather Research and Forecasting Model 4.1.3 \cite{Powers2017-my}.
+Key parameterizations relevant for this work include the RRTMG radiative transfer model \cite{Iacono2008-ax}, Thompson aerosol-aware microphysical parameterization, and Grell-Freitas convective parameterization.
+All data were regridded to a common nominally 9km regular lat-lon grid using bilinear interpolation implemented in the XESMF tools (CITE).
+
+
+\subsection*{Cloud Radiative Forcing, Cloud Fraction, and Land Albedo}
+% the radiative effect of clouds 
+The total radiative effect of clouds on the surface energy balance (CRF)\cite{Ramanathan1989-pa} is defined as the difference between clear-sky and equivalent all-sky radiation at the land surface, e.g. $CRF = R_{net}  - R_{net-clr}$ where $R_{net-clr}$ is the estimated clear-sky equivalent $R_{net}$.
+% Assuming that the change in surface longwave emission and albedo are small between clear-and all-sky cases, CRF may be decomposed further to 
+% \begin{eqnarray}\label{eq:crf}
+% CRF = CRE_{SW}\cdot (1-\alpha) + CRE_{LW} 
+% \end{eqnarray}
+To disentangle effects of cloud frequency from CRF at the monthly timescale, we estimate decompose CRF further to 
+\begin{eqnarray}\label{eq:crf_simplified}
+% CRF_{m} = f_{c,m} \left[ \frac{\partial CRE_{SW}}{\partial f_c} (1-\alpha) + \frac{\partial CRE_{LW}}{\partial f_c}\right] 
+CRF_{m} = f_{c,m}\left(\beta_{SW,m}(1-\alpha_m) + \beta_{LW,m}\right)
+\end{eqnarray}
+Where $\beta_{SW,m}$ and $\beta_{LW,m}$ are the cloud-radiative effect sensitivities to $f_c$.
+Because $\beta_{SW,m}$ and $\beta_{LW,m}$ may depend strongly on cloud optical depth, phase, and vertical structure that are seasonally dependent, we estimate them by ordinary least squares regression separately for each calendar month rather than pooling across the annual cycle. 
+In addition, the $\beta_{SW,m}$ and $\beta_{LW,m}$ sensitivities computed from WUS-D3 ERA-5 downscaled date are evaluated against CERES SYN1-Deg data \cite{Rutan2015-ar, Wielicki1996-gv} after regridding to a common 1x1 degree resolution, as well as against SAIL retrievals.
+
+% stuff about cloud fraction
+The WUSD3 dataset did not save outputs of $f_c$. 
+Therefore, similar to other studies we create an index of cloudiness \cite{Ryan2022-bx} based on clear and all-sky radiation outputs by the RRTMG model coupled with WUS-D3.
+Since we care about both day-and-nighttime CRF, we use an effective emissitivty based estimator of $f_c$ in the legacy of estimators developed by ARM program from ground observations \cite{osti_1808702, Marty2000-bf}.
+The full method is described in the supplemental material.
+\todo{COMPARISON AGAINST OBSERVED CFRAC}
+
+% f_{c} = \frac{LW\downarrow - LW_c\downarrow}{T^4\sigma} \cdot \left({1 - \frac{LW_c\downarrow}{T^4\sigma}}\right)^{-1}
+% \end{equation}
+
+
+% land albedo 
+During the course of model evaluation, we found that the WUS-D3 simulated $\alpha$ was consistently underestimated relative to the MODIS MCD43A3.061 Albedo Daily 500m product \cite{Schaaf2021}, particularly under evergreen-needleaf vegetation.
+To address this bias, we created an alternative 9km land albedo estimate using an XGBoost \cite{Chen2016-jc} regression tree model trained on vegetation parameters, near-surface meteorology, and total-grid cell snow-water equivalent against daily broadband MCD43A3 data prepared following other model evaluation studies \cite{Abolafia-Rosenzweig2025-zy}.
+
+
+
+
+\subsection*{Potential Evapotranspiration}
+Models such as WUS-D3 to not compute PET, but rather actual ET. 
+We therefore use the Penmann-Monteith (PM) equation to compute PET \cite{Milly2016-rs, Sheffield2012-ku, Allen1998-vt} from WUS-D3 outputs, given by:
+\begin{equation}\label{pm}
+% PET = \frac{\Delta R_n + \rho_a c_p \frac{(e_s - e_a)}{r_a}}{\Delta + \gamma \left( \frac{r_s + r_a}{r_a} \right)},
+PET = \mathcal{D}^{-1}\left(\Delta R_n  + \rho_a c_p \frac{VPD}{r_a}\right),
+\end{equation}
+where $\Delta$ is the slope of the saturation vapor pressure curve ($Pa \cdot K^{-1}$), $R_n$ is net radiation ($W \cdot m^{-2}$) minus the soil soil heat flux, $\rho_a$ is air density ($kg \cdot m^{-3}$), $c_p$ is the specific heat capacity of dry air ($J \cdot kg^{-1} \cdot K^{-1}$),  VPD is the vapor pressure deficit ($Pa$) and $r_a$ is aerodynamic resistance ($s \cdot m^{-1}$). 
+The denominator $\mathcal{D}$ is given by $\Delta + \gamma \left( \frac{r_s + r_a}{r_a}\right)$, where $r_s$ is surface resistance ($s \cdot m^{-1}$), and $\gamma$ is the psychrometric constant ($Pa \cdot K^{-1}$). 
+
+Daily-averaged meteorlogical data from WUS-D3 was used to compute each term and MODIS 21-category land use categories implemented in the NOAH-MP model (coupled with WUS-D3) were used to determine static land paramters to compute $r_a$, as well as monthly phenology of leaf-area index.
+$r_s$ was computed two different ways.
+PET$_{FAO}$ used $r_a$ values esimated following the United Nations Food and Agricultural Organization guidelines, assuming each well-watered leaf has a constant stomatal conductance value of 70 $s\cdot m^{-1}$ which is scaled by the leaf-area index prescribed by defauly NOAH-MP parameters.
+The second method, PET$_{BB}$, uses light-use-efficiency theory to estimate daily net-carbon assimilation using remote sensing based values \cite{Madani2017-nn} specific to each vegetation grid-type. 
+Then, an off-line Ball-Berry model \cite{Bonan2014-cv} is used to predict leaf-scale stomatal conductance based on estimated carbon-assimilation, relative humidity, and atmospheric CO2 concentration which is assumed to be well-mixed at the air-leaf interface.
+Annual observed and projected values (under the SSP3-7.0 scenario) of global CO2 amount are used to calculate PET$_{BB}$ between 1955 to the end-of-centry.
+Therefore, unlike PET$_{FAO}$, PET$_{BB}$ is intended to capture direct CO2 effects on transpiration.
+
+
+
+\subsection*{PET and Runoff Sensitivity to Net Radiation}
+The combining the analytical expression for the monthly sensitivity of $PET_{FAO}$ to $R_{net}$ and Eq.\ref{eq:crf_simplified} yields an expression for sensitivity of PET to $f_c$:
+
+\begin{equation}\label{eq:pet_rn_sens}
+\frac{\partial PET_{FAO}}{\partial f_c}|_{m} = \Delta \mathcal{D}^{-1} \cdot \left[ (\beta_{SW,m} \cdot (1-\alpha_{m}) + \beta_{LW,m}) \right] 
+\end{equation}
+
+Since the $PET_{BB}$ formulation has an additional dependency on downwelling shortwave radiation, the sensitivity expression is slightly more complicated than Eq. \ref{eq:pet_rn_sens} and is \todo{provided in the supplemental material}.
+
+It is well-recognized that runoff from uncalibrated climate models, even at 9 km resolution, may substantially misrepresent both runoff and runoff sensitivities \cite{Lehner2019-hs} due to factors related to soil-physics and model parameters requring extensive calibration \cite{Bass2023-gk, Rudisill2022-se} as well as missing representations of hillslope-scale soil-water redistribution.
+Therefore, relating changes to  PET and P to long-term changes in runoff is achieved using the Budkyo method.
+The exponential Schrieber form of the Budyko equation provides the most parsimonious approach, yielding a convenient expression for runoff sensitivity to PET and P,
+
+\begin{equation}\label{eq:budyko}
+\frac{\partial Q}{\partial PET} = -\exp\left(-\phi\right),
+\end{equation}
+and 
+\begin{equation}\label{eq:budyko2}
+\frac{\partial Q}{\partial P} = \exp\left(-\phi\right) \cdot \left( 1 + \phi \right)
+\end{equation}
+
+
+
+where $\phi$ is the aridity index ($\frac{PET}{P}$).
+The sign of this equation shows that increase in PET will tend to decrease streamflow, and the form shows that energy-limited environments ($\phi <1$) are more sensitive to PET changes than water limited regions.
+To assess the validity of the Schreiber equation, we compared average annual runoff against Budyko estimates using data from n=\todo{how many} unregulated, snow-dominated catchments from the CAMELS dataset \cite{Addor2017-zr}.
+
+% mineral dust deposition  and enhancement of demand via
+
+% High-elevations are likely warming at rates exceeding global averages \cite{McAfee2019-mt} due to a variety of thermodynamic mechanisms \cite{Byrne2024-bd}, leading to declining fractions of snowfall relative to rain \cite{Siirila-Woodburn2021-vd}, declining landscape snow water storage \cite{Hale2023-kx}, and reduced runoff efficiencies \cite{Berghuijs2014-un}.
+% Snow declines \cite{Siirila-Woodburn2021-vd} portend land-surfaces that absorb higher fractions of incident sunlight (increasing evaporative demand) through the snow-albedo-feedback mechanism. 
+
+\begin{align}
+R_\text{net} &= SW\downarrow(1 - \alpha) + LW\downarrow - LW\uparrow \\
+R_\text{net} &= (SW_\text{clr}\downarrow + \beta_{SW} \cdot f_c) (1-\alpha) + (LW_\text{clr}\downarrow + \beta_{LW} \cdot f_c) - LW^\uparrow \\    
+\end{align}
+
+
+
+\begin{align}
+\Delta R_\text{net} \approx &\left[(1-\bar{\alpha})\bar{\beta}{SW} + \bar{\beta}{LW}\right]\Delta f_c \\
+&+ (1-\bar{\alpha})\bar{f}c\Delta\beta{SW} \\
+&+ \bar{f}c\Delta\beta{LW} \\
+&- \overline{SW^\downarrow}\Delta\alpha \\
+&+ (1-\bar{\alpha})\Delta SW^\downarrow_\text{clr} \\
+&+ \Delta LW^\downarrow_\text{clr} \\
+&- \Delta LW^{\uparrow} \\
+&+ \varepsilon
+\end{align}
+
+
+
+$\Delta f_c$ term: negative (fewer clouds → less SW blocked, but also less LW↓) \\ 
+$\Delta\beta_{SW}$ term: your main CRF story — sign depends on whether clouds brighten \\ 
+$\Delta\alpha$ term: negative (less snow → lower albedo → more SW absorbed → positive Rnet) \\ 
+$\Delta LW^\downarrow_\text{clr}$: positive (greenhouse warming) \\ 
+$\Delta LW^\uparrow$: negative (warmer surface emits more) \\ 
+
+
+% Within this water balance framework, hydrologic drought may manifest as declining water supply (P), increased water demand (ET), or long-term interactions with surface water storage (e.g., glaciers)\cite{Huss2011-zy} and groundwater \cite{Carroll2024-bf}, though the latter are commonly assumed to be comparatively small.
+
+
+% stuff about snow and ice.
+% Ice is among earth's brightest substances \cite{Warren1982-pc} that manifests in addition to thermal inertia mechanisms \cite{Rudisill2021-kq}.
+% Atmospheric demand for water vapor increases exponentially as a function of increasing air temperature \cite{Held2006-ve}, b
+
+% what happens with climate 
+
+
+\newpage
+\clearpage
+% Clouds and snow are optically similar 
+% Snow is among the brightest naturally occurring land surfaces and is composed primarily of ice-grains 
+
+
+% The balance of potential evapotransipiration -- largely a function of Net Radiation --- and precipitation to a large extent predict water yield in terrestrial regions through the budyko relationship 
+
+% The relationship between declining snow cover, albedo of the land surface, and cloudiness has never been interrogated to-date 
+
+% identifying relationships is crucial for setting priorities for earth observations supporting seasonal-to-subseasonal water yield prediction and identifying model biases that limit such predictions 
+
+
+\begin{figure}
+    \includegraphics{figures/figure1.png}
+    \caption{TEST}
+\end{figure}
+
+\begin{figure}
+    \includegraphics{figures/figure2.png}
+    \caption{TEST}
+\end{figure}
+
+
+\begin{figure}
+    \includegraphics{figures/figure3.png}
+    \caption{TEST}
+\end{figure}
+
+\clearpage
+\newpage
+
+
+
+% --- BIBLIOGRAPHY ---
+% \bibliographystyle{plainnat} 
+\bibliography{paperpile} % Ensure paperpile.bib is in the same folder
+
+
+
+\end{document}

@@ -1,0 +1,287 @@
+\begin{thebibliography}{10}
+\urlstyle{rm}
+\expandafter\ifx\csname url\endcsname\relax
+  \def\url#1{\texttt{#1}}\fi
+\expandafter\ifx\csname urlprefix\endcsname\relax\def\urlprefix{URL }\fi
+\expandafter\ifx\csname doiprefix\endcsname\relax\def\doiprefix{DOI: }\fi
+\providecommand{\bibinfo}[2]{#2}
+\providecommand{\eprint}[2][]{\url{#2}}
+
+\bibitem{Snethlage2022-bw}
+\bibinfo{author}{Snethlage, M.~A.} \emph{et~al.}
+\newblock \bibinfo{journal}{\bibinfo{title}{A hierarchical inventory of the world's mountains for global comparative mountain science}}.
+\newblock {\emph{\JournalTitle{Sci Data}}} \textbf{\bibinfo{volume}{9}}, \bibinfo{pages}{149}, \doiprefix\url{10.1038/s41597-022-01256-y} (\bibinfo{year}{2022}).
+
+\bibitem{Viviroli2007-iy}
+\bibinfo{author}{Viviroli, D.}, \bibinfo{author}{Dürr, H.~H.}, \bibinfo{author}{Messerli, B.}, \bibinfo{author}{Meybeck, M.} \& \bibinfo{author}{Weingartner, R.}
+\newblock \bibinfo{journal}{\bibinfo{title}{Mountains of the world, water towers for humanity: Typology, mapping, and global significance: {MOUNTAINS} {AS} {WATER} {TOWERS} {FOR} {HUMANITY}}}.
+\newblock {\emph{\JournalTitle{Water Resour. Res.}}} \textbf{\bibinfo{volume}{43}}, \doiprefix\url{10.1029/2006wr005653} (\bibinfo{year}{2007}).
+
+\bibitem{Huss2011-zy}
+\bibinfo{author}{Huss, M.}
+\newblock \bibinfo{journal}{\bibinfo{title}{Present and future contribution of glacier storage change to runoff from macroscale drainage basins in europe: {GLACIER} {CONTRIBUTION} {TO} {CONTINENTAL}-{SCALE} {RUNOFF}}}.
+\newblock {\emph{\JournalTitle{Water Resour. Res.}}} \textbf{\bibinfo{volume}{47}}, \doiprefix\url{10.1029/2010wr010299} (\bibinfo{year}{2011}).
+
+\bibitem{Barnett2005-wv}
+\bibinfo{author}{Barnett, T.~P.}, \bibinfo{author}{Adam, J.~C.} \& \bibinfo{author}{Lettenmaier, D.~P.}
+\newblock \bibinfo{journal}{\bibinfo{title}{Potential impacts of a warming climate on water availability in snow-dominated regions}}.
+\newblock {\emph{\JournalTitle{Nature}}} \textbf{\bibinfo{volume}{438}}, \bibinfo{pages}{303--309}, \doiprefix\url{10.1038/nature04141} (\bibinfo{year}{2005}).
+
+\bibitem{Immerzeel2020-mq}
+\bibinfo{author}{Immerzeel, W.~W.} \emph{et~al.}
+\newblock \bibinfo{journal}{\bibinfo{title}{Importance and vulnerability of the world's water towers}}.
+\newblock {\emph{\JournalTitle{Nature}}} \textbf{\bibinfo{volume}{577}}, \bibinfo{pages}{364--369}, \doiprefix\url{10.1038/s41586-019-1822-y} (\bibinfo{year}{2020}).
+
+\bibitem{Li2017-dj}
+\bibinfo{author}{Li, D.}, \bibinfo{author}{Wrzesien, M.~L.}, \bibinfo{author}{Durand, M.}, \bibinfo{author}{Adam, J.} \& \bibinfo{author}{Lettenmaier, D.~P.}
+\newblock \bibinfo{journal}{\bibinfo{title}{How much runoff originates as snow in the western united states, and how will that change in the future?}}
+\newblock {\emph{\JournalTitle{Geophys. Res. Lett.}}} \textbf{\bibinfo{volume}{44}}, \bibinfo{pages}{6163--6172}, \doiprefix\url{10.1002/2017gl073551} (\bibinfo{year}{2017}).
+
+\bibitem{Dettinger2015-tr}
+\bibinfo{author}{Dettinger, M.~D.}, \bibinfo{author}{{U.S. Geological Survey and Scripps Institution of Oceanography}}, \bibinfo{author}{Anderson, M.~L.} \& \bibinfo{author}{{California Department of Water Resources}}.
+\newblock \bibinfo{journal}{\bibinfo{title}{Storage in california's reservois and snowpack in this time of drought}}.
+\newblock {\emph{\JournalTitle{San Franc. Estuary Watershed Sci.}}} \textbf{\bibinfo{volume}{13}}, \doiprefix\url{10.15447/sfews.2015v13iss2art1} (\bibinfo{year}{2015}).
+
+\bibitem{Serreze1999-as}
+\bibinfo{author}{Serreze, M.~C.}, \bibinfo{author}{Clark, M.~P.}, \bibinfo{author}{Armstrong, R.~L.}, \bibinfo{author}{McGinnis, D.~A.} \& \bibinfo{author}{Pulwarty, R.~S.}
+\newblock \bibinfo{journal}{\bibinfo{title}{Characteristics of the western united states snowpack from snowpack telemetry ({SNOTEL}) data}}.
+\newblock {\emph{\JournalTitle{Water Resour. Res.}}} \textbf{\bibinfo{volume}{35}}, \bibinfo{pages}{2145--2160}, \doiprefix\url{10.1029/1999wr900090} (\bibinfo{year}{1999}).
+
+\bibitem{Cowherd2024-zm}
+\bibinfo{author}{Cowherd, M.} \emph{et~al.}
+\newblock \bibinfo{journal}{\bibinfo{title}{Climate change-resilient snowpack estimation in the western united states}}.
+\newblock {\emph{\JournalTitle{Commun. Earth Environ.}}} \textbf{\bibinfo{volume}{5}}, \bibinfo{pages}{337}, \doiprefix\url{10.1038/s43247-024-01496-3} (\bibinfo{year}{2024}).
+
+\bibitem{Livneh2020-jk}
+\bibinfo{author}{Livneh, B.} \& \bibinfo{author}{Badger, A.~M.}
+\newblock \bibinfo{journal}{\bibinfo{title}{Drought less predictable under declining future snowpack}}.
+\newblock {\emph{\JournalTitle{Nature Climate Change}}} \textbf{\bibinfo{volume}{10}}, \bibinfo{pages}{452--458}, \doiprefix\url{10.1038/s41558-020-0754-8} (\bibinfo{year}{2020}).
+
+\bibitem{Pagano2004-xp}
+\bibinfo{author}{Pagano, T.}, \bibinfo{author}{Garen, D.} \& \bibinfo{author}{Sorooshian, S.}
+\newblock \bibinfo{journal}{\bibinfo{title}{Evaluation of official western {U}.s. seasonal water supply outlooks, {1922–2002}}}.
+\newblock {\emph{\JournalTitle{J. Hydrometeorol.}}} \textbf{\bibinfo{volume}{5}}, \bibinfo{pages}{896--909}, \doiprefix\url{10.1175/1525-7541(2004)005<0896:eoowus>2.0.co;2} (\bibinfo{year}{2004}).
+
+\bibitem{Roderick2014-ik}
+\bibinfo{author}{Roderick, M.~L.}, \bibinfo{author}{Sun, F.}, \bibinfo{author}{Lim, W.~H.} \& \bibinfo{author}{Farquhar, G.~D.}
+\newblock \bibinfo{journal}{\bibinfo{title}{A general framework for understanding the response of the water cycle to global warming over land and ocean}}.
+\newblock {\emph{\JournalTitle{Hydrol. Earth Syst. Sci.}}} \textbf{\bibinfo{volume}{18}}, \bibinfo{pages}{1575--1589}, \doiprefix\url{10.5194/hess-18-1575-2014} (\bibinfo{year}{2014}).
+
+\bibitem{Milly2016-rs}
+\bibinfo{author}{Milly, P. C.~D.} \& \bibinfo{author}{Dunne, K.~A.}
+\newblock \bibinfo{journal}{\bibinfo{title}{Potential evapotranspiration and continental drying}}.
+\newblock {\emph{\JournalTitle{Nat. Clim. Chang.}}} \textbf{\bibinfo{volume}{6}}, \bibinfo{pages}{946--949}, \doiprefix\url{10.1038/nclimate3046} (\bibinfo{year}{2016}).
+
+\bibitem{Sheffield2012-ku}
+\bibinfo{author}{Sheffield, J.}, \bibinfo{author}{Wood, E.~F.} \& \bibinfo{author}{Roderick, M.~L.}
+\newblock \bibinfo{journal}{\bibinfo{title}{Little change in global drought over the past 60 years}}.
+\newblock {\emph{\JournalTitle{Nature}}} \textbf{\bibinfo{volume}{491}}, \bibinfo{pages}{435--438}, \doiprefix\url{10.1038/nature11575} (\bibinfo{year}{2012}).
+
+\bibitem{Allen1998-vt}
+\bibinfo{author}{Allen, R.~G.}, \bibinfo{author}{Pereira, L.~S.}, \bibinfo{author}{Raes, D.} \& \bibinfo{author}{Smith, M.}
+\newblock \bibinfo{title}{Crop evapotranspiration: Guidelines for computing crop water requirements}.
+\newblock \bibinfo{type}{FAO Irrigation and Drainage Paper} \bibinfo{number}{56}, \bibinfo{institution}{Food and Agriculture Organization of the United Nations}, \bibinfo{address}{Rome, Italy} (\bibinfo{year}{1998}).
+
+\bibitem{Gentine2012-gn}
+\bibinfo{author}{Gentine, P.}, \bibinfo{author}{D'Odorico, P.}, \bibinfo{author}{Lintner, B.~R.}, \bibinfo{author}{Sivandran, G.} \& \bibinfo{author}{Salvucci, G.}
+\newblock \bibinfo{journal}{\bibinfo{title}{Interdependence of climate, soil, and vegetation as constrained by the budyko curve: {CLIMATE}, {SOIL}, {AND} {VEGETATION} {DEPENDENCE}}}.
+\newblock {\emph{\JournalTitle{Geophys. Res. Lett.}}} \textbf{\bibinfo{volume}{39}}, \doiprefix\url{10.1029/2012gl053492} (\bibinfo{year}{2012}).
+
+\bibitem{Yin2005-sm}
+\bibinfo{author}{Yin, J.~H.}
+\newblock \bibinfo{journal}{\bibinfo{title}{A consistent poleward shift of the storm tracks in simulations of {21st} century climate: {POLEWARD} {SHIFT} {OF} {THE} {STORM} {TRACKS}}}.
+\newblock {\emph{\JournalTitle{Geophys. Res. Lett.}}} \textbf{\bibinfo{volume}{32}}, \doiprefix\url{10.1029/2005gl023684} (\bibinfo{year}{2005}).
+
+\bibitem{Siirila-Woodburn2021-vd}
+\bibinfo{author}{Siirila-Woodburn, E.~R.}, \bibinfo{author}{Rhoades, A.~M.}, \bibinfo{author}{Hatchett, B.~J.}, \bibinfo{author}{Huning, L.~S.} \emph{et~al.}
+\newblock \bibinfo{journal}{\bibinfo{title}{A low-to-no snow future and its impacts on water resources in the western united states}}.
+\newblock {\emph{\JournalTitle{Nature Reviews Earth \& Environment}}} \textbf{\bibinfo{volume}{2}}, \bibinfo{pages}{800--819}, \doiprefix\url{10.1038/s43017-021-00219-y} (\bibinfo{year}{2021}).
+
+\bibitem{Hale2023-kx}
+\bibinfo{author}{Hale, K.~E.}, \bibinfo{author}{Jennings, K.~S.}, \bibinfo{author}{Musselman, K.~N.}, \bibinfo{author}{Livneh, B.} \& \bibinfo{author}{Molotch, N.~P.}
+\newblock \bibinfo{journal}{\bibinfo{title}{Recent decreases in snow water storage in western north america}}.
+\newblock {\emph{\JournalTitle{Communications Earth \& Environment}}} \textbf{\bibinfo{volume}{4}}, \bibinfo{pages}{1--11}, \doiprefix\url{10.1038/s43247-023-00751-3} (\bibinfo{year}{2023}).
+
+\bibitem{Das2011-zo}
+\bibinfo{author}{Das, T.}, \bibinfo{author}{Pierce, D.~W.}, \bibinfo{author}{Cayan, D.~R.}, \bibinfo{author}{Vano, J.~A.} \& \bibinfo{author}{Lettenmaier, D.~P.}
+\newblock \bibinfo{journal}{\bibinfo{title}{The importance of warm season warming to western {U}.{S}. streamflow changes: {WARM} {SEASON} {WARMING} {STREAMFLOW} {CHANGES}}}.
+\newblock {\emph{\JournalTitle{Geophys. Res. Lett.}}} \textbf{\bibinfo{volume}{38}}, \doiprefix\url{10.1029/2011gl049660} (\bibinfo{year}{2011}).
+
+\bibitem{Overpeck2020-sg}
+\bibinfo{author}{Overpeck, J.~T.} \& \bibinfo{author}{Udall, B.}
+\newblock \bibinfo{journal}{\bibinfo{title}{Climate change and the aridification of north america}}.
+\newblock {\emph{\JournalTitle{Proc. Natl. Acad. Sci. U. S. A.}}} \textbf{\bibinfo{volume}{117}}, \bibinfo{pages}{11856--11858}, \doiprefix\url{10.1073/pnas.2006323117} (\bibinfo{year}{2020}).
+
+\bibitem{stone2026}
+\bibinfo{author}{Stone, H.} \& \bibinfo{author}{Maxwell, R.}
+\newblock \bibinfo{journal}{\bibinfo{title}{Vegetation groundwater use drives streamflow declines in {Colorado River} headwaters}}.
+\newblock {\emph{\JournalTitle{Research Square (preprint)}}} \doiprefix\url{10.21203/rs.3.rs-8735125/v1} (\bibinfo{year}{2026}).
+\newblock \bibinfo{note}{Version 1, 09 February 2026}.
+
+\bibitem{Bass2023-gk}
+\bibinfo{author}{Bass, B.}, \bibinfo{author}{Goldenson, N.}, \bibinfo{author}{Rahimi, S.} \& \bibinfo{author}{Hall, A.}
+\newblock \bibinfo{journal}{\bibinfo{title}{Aridification of colorado river basin's snowpack regions has driven water losses despite ameliorating effects of vegetation}}.
+\newblock {\emph{\JournalTitle{Water Resour. Res.}}} \textbf{\bibinfo{volume}{59}}, \doiprefix\url{10.1029/2022wr033454} (\bibinfo{year}{2023}).
+
+\bibitem{Milly2020-nk}
+\bibinfo{author}{Milly, P. C.~D.} \& \bibinfo{author}{Dunne, K.~A.}
+\newblock \bibinfo{journal}{\bibinfo{title}{Colorado river flow dwindles as warming-driven loss of reflective snow energizes evaporation}}.
+\newblock {\emph{\JournalTitle{Science}}} \textbf{\bibinfo{volume}{367}}, \bibinfo{pages}{1252--1255}, \doiprefix\url{10.1126/science.aay9187} (\bibinfo{year}{2020}).
+
+\bibitem{Hogan2024-wa}
+\bibinfo{author}{Hogan, D.} \& \bibinfo{author}{Lundquist, J.~D.}
+\newblock \bibinfo{journal}{\bibinfo{title}{Recent upper colorado river streamflow declines driven by loss of spring precipitation}}.
+\newblock {\emph{\JournalTitle{Geophys. Res. Lett.}}} \textbf{\bibinfo{volume}{51}}, \doiprefix\url{10.1029/2024gl109826} (\bibinfo{year}{2024}).
+
+\bibitem{Notarnicola2020-eo}
+\bibinfo{author}{Notarnicola, C.}
+\newblock \bibinfo{journal}{\bibinfo{title}{Hotspots of snow cover changes in global mountain regions over {2000–2018}}}.
+\newblock {\emph{\JournalTitle{Remote Sens. Environ.}}} \textbf{\bibinfo{volume}{243}}, \bibinfo{pages}{111781}, \doiprefix\url{10.1016/j.rse.2020.111781} (\bibinfo{year}{2020}).
+
+\bibitem{Platnick2001-mp}
+\bibinfo{author}{Platnick, S.}, \bibinfo{author}{Li, J.~Y.}, \bibinfo{author}{King, M.~D.}, \bibinfo{author}{Gerber, H.} \& \bibinfo{author}{Hobbs, P.~V.}
+\newblock \bibinfo{journal}{\bibinfo{title}{A solar reflectance method for retrieving the optical thickness and droplet size of liquid water clouds over snow and ice surfaces}}.
+\newblock {\emph{\JournalTitle{J. Geophys. Res.}}} \textbf{\bibinfo{volume}{106}}, \bibinfo{pages}{15185--15199}, \doiprefix\url{10.1029/2000jd900441} (\bibinfo{year}{2001}).
+
+\bibitem{Stillinger2019-gj}
+\bibinfo{author}{Stillinger, T.}, \bibinfo{author}{Roberts, D.~A.}, \bibinfo{author}{Collar, N.~M.} \& \bibinfo{author}{Dozier, J.}
+\newblock \bibinfo{journal}{\bibinfo{title}{Cloud masking for landsat 8 and {MODIS} terra over snow-covered terrain: Error analysis and spectral similarity between snow and cloud}}.
+\newblock {\emph{\JournalTitle{Water Resour. Res.}}} \textbf{\bibinfo{volume}{55}}, \bibinfo{pages}{6169--6184}, \doiprefix\url{10.1029/2019WR024932} (\bibinfo{year}{2019}).
+
+\bibitem{Dessler2010-bg}
+\bibinfo{author}{Dessler, A.~E.}
+\newblock \bibinfo{journal}{\bibinfo{title}{A determination of the cloud feedback from climate variations over the past decade}}.
+\newblock {\emph{\JournalTitle{Science}}} \textbf{\bibinfo{volume}{330}}, \bibinfo{pages}{1523--1527}, \doiprefix\url{10.1126/science.1192546} (\bibinfo{year}{2010}).
+
+\bibitem{Ambach1974-jp}
+\bibinfo{author}{Ambach, W.}
+\newblock \bibinfo{journal}{\bibinfo{title}{The influence of cloudiness on the net radiation balance of a snow surface with high albedo}}.
+\newblock {\emph{\JournalTitle{J. Glaciol.}}} \textbf{\bibinfo{volume}{13}}, \bibinfo{pages}{73--84}, \doiprefix\url{10.3189/S0022143000023388} (\bibinfo{year}{1974}).
+
+\bibitem{Shupe2004-kl}
+\bibinfo{author}{Shupe, M.~D.} \& \bibinfo{author}{Intrieri, J.~M.}
+\newblock \bibinfo{journal}{\bibinfo{title}{Cloud radiative forcing of the arctic surface: The influence of cloud properties, surface albedo, and solar zenith angle}}.
+\newblock {\emph{\JournalTitle{J. Clim.}}} \textbf{\bibinfo{volume}{17}}, \bibinfo{pages}{616--628}, \doiprefix\url{10.1175/1520-0442(2004)017<0616:CRFOTA>2.0.CO;2} (\bibinfo{year}{2004}).
+
+\bibitem{Cox2015-qo}
+\bibinfo{author}{Cox, C.~J.}, \bibinfo{author}{Walden, V.~P.}, \bibinfo{author}{Rowe, P.~M.} \& \bibinfo{author}{Shupe, M.~D.}
+\newblock \bibinfo{journal}{\bibinfo{title}{Humidity trends imply increased sensitivity to clouds in a warming arctic}}.
+\newblock {\emph{\JournalTitle{Nat. Commun.}}} \textbf{\bibinfo{volume}{6}}, \bibinfo{pages}{10117}, \doiprefix\url{10.1038/ncomms10117} (\bibinfo{year}{2015}).
+
+\bibitem{Conway2015-oo}
+\bibinfo{author}{Conway, J.~P.}, \bibinfo{author}{Cullen, N.~J.}, \bibinfo{author}{Spronken-Smith, R.~A.} \& \bibinfo{author}{Fitzsimons, S.~J.}
+\newblock \bibinfo{journal}{\bibinfo{title}{All-sky radiation over a glacier surface in the southern alps of new zealand: characterizing cloud effects on incoming shortwave, longwave and net radiation}}.
+\newblock {\emph{\JournalTitle{Int. J. Climatol.}}} \textbf{\bibinfo{volume}{35}}, \bibinfo{pages}{699--713}, \doiprefix\url{10.1002/joc.4014} (\bibinfo{year}{2015}).
+
+\bibitem{Rudisill2025-cx}
+\bibinfo{author}{Rudisill, W.}, \bibinfo{author}{Feldman, D.}, \bibinfo{author}{Cox, C.~J.}, \bibinfo{author}{Riihimaki, L.} \emph{et~al.}
+\newblock \bibinfo{journal}{\bibinfo{title}{Seasonality and albedo dependence of cloud radiative forcing in the upper colorado river basin}}.
+\newblock {\emph{\JournalTitle{J. Geophys. Res.}}} \textbf{\bibinfo{volume}{130}}, \bibinfo{pages}{e2024JD042366}, \doiprefix\url{10.1029/2024JD042366} (\bibinfo{year}{2025}).
+
+\bibitem{Zelinka2017-zi}
+\bibinfo{author}{Zelinka, M.~D.}, \bibinfo{author}{Randall, D.~A.}, \bibinfo{author}{Webb, M.~J.} \& \bibinfo{author}{Klein, S.~A.}
+\newblock \bibinfo{journal}{\bibinfo{title}{Clearing clouds of uncertainty}}.
+\newblock {\emph{\JournalTitle{Nat. Clim. Chang.}}} \textbf{\bibinfo{volume}{7}}, \bibinfo{pages}{674--678}, \doiprefix\url{10.1038/nclimate3402} (\bibinfo{year}{2017}).
+
+\bibitem{Mather2013-zz}
+\bibinfo{author}{Mather, J.~H.} \& \bibinfo{author}{Voyles, J.~W.}
+\newblock \bibinfo{journal}{\bibinfo{title}{The arm climate research facility: A review of structure and capabilities}}.
+\newblock {\emph{\JournalTitle{Bull. Am. Meteorol. Soc.}}} \textbf{\bibinfo{volume}{94}}, \bibinfo{pages}{377--392}, \doiprefix\url{10.1175/BAMS-D-11-00218.1} (\bibinfo{year}{2013}).
+
+\bibitem{Feldman2023-gp}
+\bibinfo{author}{Feldman, D.~R.}, \bibinfo{author}{Aiken, A.~C.}, \bibinfo{author}{Boos, W.~R.}, \bibinfo{author}{Carroll, R. W.~H.} \emph{et~al.}
+\newblock \bibinfo{journal}{\bibinfo{title}{The surface atmosphere integrated field laboratory ({SAIL}) campaign}}.
+\newblock {\emph{\JournalTitle{Bull. Am. Meteorol. Soc.}}} \textbf{\bibinfo{volume}{104}}, \bibinfo{pages}{E2192--E2222}, \doiprefix\url{10.1175/bams-d-22-0049.1} (\bibinfo{year}{2023}).
+
+\bibitem{Norris2016-dh}
+\bibinfo{author}{Norris, J.~R.} \emph{et~al.}
+\newblock \bibinfo{journal}{\bibinfo{title}{Evidence for climate change in the satellite cloud record}}.
+\newblock {\emph{\JournalTitle{Nature}}} \textbf{\bibinfo{volume}{536}}, \bibinfo{pages}{72--75}, \doiprefix\url{10.1038/nature18273} (\bibinfo{year}{2016}).
+
+\bibitem{Rahimi2023-xc}
+\bibinfo{author}{Rahimi, S.}, \bibinfo{author}{Huang, L.}, \bibinfo{author}{Norris, J.}, \bibinfo{author}{Hall, A.} \emph{et~al.}
+\newblock \bibinfo{journal}{\bibinfo{title}{An overview of the western united states dynamically downscaled dataset ({WUS-D3})}}.
+\newblock {\emph{\JournalTitle{Geoscientific Model Development Discussions}}} \textbf{\bibinfo{volume}{17}}, \bibinfo{pages}{2265--2286}, \doiprefix\url{10.5194/gmd-2023-162} (\bibinfo{year}{2023}).
+
+\bibitem{Powers2017-my}
+\bibinfo{author}{Powers, J.~G.}, \bibinfo{author}{Klemp, J.~B.}, \bibinfo{author}{Skamarock, W.~C.}, \bibinfo{author}{Davis, C.~A.} \emph{et~al.}
+\newblock \bibinfo{journal}{\bibinfo{title}{The weather research and forecasting model: Overview, system efforts, and future directions}}.
+\newblock {\emph{\JournalTitle{Bull. Am. Meteorol. Soc.}}} \textbf{\bibinfo{volume}{98}}, \bibinfo{pages}{1717--1737}, \doiprefix\url{10.1175/BAMS-D-15-00308.1} (\bibinfo{year}{2017}).
+
+\bibitem{Iacono2008-ax}
+\bibinfo{author}{Iacono, M.~J.} \emph{et~al.}
+\newblock \bibinfo{journal}{\bibinfo{title}{Radiative forcing by long-lived greenhouse gases: Calculations with the {AER} radiative transfer models}}.
+\newblock {\emph{\JournalTitle{J. Geophys. Res.}}} \textbf{\bibinfo{volume}{113}}, \doiprefix\url{10.1029/2008jd009944} (\bibinfo{year}{2008}).
+
+\bibitem{Ramanathan1989-pa}
+\bibinfo{author}{Ramanathan, V.} \emph{et~al.}
+\newblock \bibinfo{journal}{\bibinfo{title}{Cloud-radiative forcing and climate: results from the earth radiation budget experiment}}.
+\newblock {\emph{\JournalTitle{Science}}} \textbf{\bibinfo{volume}{243}}, \bibinfo{pages}{57--63}, \doiprefix\url{10.1126/science.243.4887.57} (\bibinfo{year}{1989}).
+
+\bibitem{Rutan2015-ar}
+\bibinfo{author}{Rutan, D.~A.} \emph{et~al.}
+\newblock \bibinfo{journal}{\bibinfo{title}{{CERES} synoptic product: Methodology and validation of surface radiant flux}}.
+\newblock {\emph{\JournalTitle{J. Atmos. Ocean. Technol.}}} \textbf{\bibinfo{volume}{32}}, \bibinfo{pages}{1121--1143}, \doiprefix\url{10.1175/JTECH-D-14-00165.1} (\bibinfo{year}{2015}).
+
+\bibitem{Wielicki1996-gv}
+\bibinfo{author}{Wielicki, B.~A.} \emph{et~al.}
+\newblock \bibinfo{journal}{\bibinfo{title}{Clouds and the earth's radiant energy system ({CERES}): An earth observing system experiment}}.
+\newblock {\emph{\JournalTitle{Bull. Am. Meteorol. Soc.}}} \textbf{\bibinfo{volume}{77}}, \bibinfo{pages}{853--868}, \doiprefix\url{10.1175/1520-0477(1996)077<0853:CATERE>2.0.CO;2} (\bibinfo{year}{1996}).
+
+\bibitem{Ryan2022-bx}
+\bibinfo{author}{Ryan, J.~C.} \emph{et~al.}
+\newblock \bibinfo{journal}{\bibinfo{title}{Decreasing surface albedo signifies a growing importance of clouds for greenland ice sheet meltwater production}}.
+\newblock {\emph{\JournalTitle{Nat. Commun.}}} \textbf{\bibinfo{volume}{13}}, \bibinfo{pages}{4205}, \doiprefix\url{10.1038/s41467-022-31434-w} (\bibinfo{year}{2022}).
+
+\bibitem{osti_1808702}
+\bibinfo{author}{Riihimaki, L.~D.}, \bibinfo{author}{Gaustad, K.~L.} \& \bibinfo{author}{Long, C.~N.}
+\newblock \bibinfo{title}{Radiative flux analysis (radfluxanal) value-added product: Retrieval of clear-sky broadband radiative fluxes and other derived values}.
+\newblock \bibinfo{type}{Tech. Rep.}, \bibinfo{institution}{DOE Office of Science Atmospheric Radiation Measurement (ARM) Program (United States)} (\bibinfo{year}{2019}).
+
+\bibitem{Marty2000-bf}
+\bibinfo{author}{Marty, C.} \& \bibinfo{author}{Philipona, R.}
+\newblock \bibinfo{journal}{\bibinfo{title}{The clear‐sky index to separate clear‐sky from cloudy‐sky situations in climate research}}.
+\newblock {\emph{\JournalTitle{Geophys. Res. Lett.}}} \textbf{\bibinfo{volume}{27}}, \bibinfo{pages}{2649--2652}, \doiprefix\url{10.1029/2000gl011743} (\bibinfo{year}{2000}).
+
+\bibitem{Schaaf2021}
+\bibinfo{author}{Schaaf, C.} \& \bibinfo{author}{Wang, Z.}
+\newblock \bibinfo{title}{{MODIS/Terra+Aqua BRDF/Albedo Daily L3 Global - 500m V061}}.
+\newblock \bibinfo{howpublished}{NASA Land Processes Distributed Active Archive Center}, \doiprefix\url{10.5067/MODIS/MCD43A3.061} (\bibinfo{year}{2021}).
+\newblock \bibinfo{note}{Accessed: 2026-03-13}.
+
+\bibitem{Chen2016-jc}
+\bibinfo{author}{Chen, T.} \& \bibinfo{author}{Guestrin, C.}
+\newblock \bibinfo{journal}{\bibinfo{title}{Xgboost: A scalable tree boosting system}}.
+\newblock {\emph{\JournalTitle{Proceedings of the 22nd acm sigkdd international}}}  (\bibinfo{year}{2016}).
+
+\bibitem{Abolafia-Rosenzweig2025-zy}
+\bibinfo{author}{Abolafia-Rosenzweig, R.}, \bibinfo{author}{He, C.}, \bibinfo{author}{Lin, T.-S.}, \bibinfo{author}{Barlage, M.} \& \bibinfo{author}{Rittger, K.}
+\newblock \bibinfo{journal}{\bibinfo{title}{Improved cross‐scale snow cover simulations by developing a scale‐aware ground snow cover fraction parameterization in the {Noah‐MP} land surface model}}.
+\newblock {\emph{\JournalTitle{J. Adv. Model. Earth Syst.}}} \textbf{\bibinfo{volume}{17}}, \bibinfo{pages}{e2024MS004704}, \doiprefix\url{10.1029/2024ms004704} (\bibinfo{year}{2025}).
+
+\bibitem{Madani2017-nn}
+\bibinfo{author}{Madani, N.}, \bibinfo{author}{Kimball, J.~S.} \& \bibinfo{author}{Running, S.~W.}
+\newblock \bibinfo{journal}{\bibinfo{title}{Improving global gross primary productivity estimates by computing optimum light use efficiencies using flux tower data: Improving {GPP} modeling using optimum {LUE}}}.
+\newblock {\emph{\JournalTitle{J. Geophys. Res. Biogeosci.}}} \textbf{\bibinfo{volume}{122}}, \bibinfo{pages}{2939--2951}, \doiprefix\url{10.1002/2017jg004142} (\bibinfo{year}{2017}).
+
+\bibitem{Bonan2014-cv}
+\bibinfo{author}{Bonan, G.~B.}, \bibinfo{author}{Williams, M.}, \bibinfo{author}{Fisher, R.~A.} \& \bibinfo{author}{Oleson, K.~W.}
+\newblock \bibinfo{journal}{\bibinfo{title}{Modeling stomatal conductance in the earth system: linking leaf water-use efficiency and water transport along the soil–plant–atmosphere continuum}}.
+\newblock {\emph{\JournalTitle{Geosci. Model Dev.}}} \textbf{\bibinfo{volume}{7}}, \bibinfo{pages}{2193--2222}, \doiprefix\url{10.5194/gmd-7-2193-2014} (\bibinfo{year}{2014}).
+
+\bibitem{Lehner2019-hs}
+\bibinfo{author}{Lehner, F.} \emph{et~al.}
+\newblock \bibinfo{journal}{\bibinfo{title}{The potential to reduce uncertainty in regional runoff projections from climate models}}.
+\newblock {\emph{\JournalTitle{Nat. Clim. Chang.}}} \textbf{\bibinfo{volume}{9}}, \bibinfo{pages}{926--933}, \doiprefix\url{10.1038/s41558-019-0639-x} (\bibinfo{year}{2019}).
+
+\bibitem{Rudisill2022-se}
+\bibinfo{author}{Rudisill, W.}, \bibinfo{author}{Kaiser, K.~E.} \& \bibinfo{author}{Flores, A.~N.}
+\newblock \bibinfo{journal}{\bibinfo{title}{Evaluating long‐term {One‐Way} {Atmosphere‐Hydrology} simulations and the impacts of {Two‐Way} coupling in four mountain watersheds}}.
+\newblock {\emph{\JournalTitle{Hydrol. Process.}}} \textbf{\bibinfo{volume}{36}}, \doiprefix\url{10.1002/hyp.14578} (\bibinfo{year}{2022}).
+
+\bibitem{Addor2017-zr}
+\bibinfo{author}{Addor, N.}, \bibinfo{author}{Newman, A.~J.}, \bibinfo{author}{Mizukami, N.} \& \bibinfo{author}{Clark, M.~P.}
+\newblock \bibinfo{journal}{\bibinfo{title}{The {CAMELS} data set: catchment attributes and meteorology for large-sample studies}}.
+\newblock {\emph{\JournalTitle{Hydrol. Earth Syst. Sci.}}} \textbf{\bibinfo{volume}{21}}, \bibinfo{pages}{5293--5313}, \doiprefix\url{10.5194/hess-21-5293-2017} (\bibinfo{year}{2017}).
+
+\end{thebibliography}

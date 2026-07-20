@@ -1,0 +1,49 @@
+This is BibTeX, Version 0.99d (TeX Live 2025/Homebrew)
+Capacity: max_strings=200000, hash_size=200000, hash_prime=170003
+The top-level auxiliary file: main.aux
+The style file: naturemag-doi.bst
+Database file #1: paperpile.bib
+Warning--I'm ignoring Feldman2023-gp's extra "number" field
+--line 835 of file paperpile.bib
+You've used 55 entries,
+            2380 wiz_defined-function locations,
+            1425 strings with 22998 characters,
+and the built_in function-call counts, 22601 in all, are:
+= -- 1580
+> -- 680
+< -- 1
++ -- 340
+- -- 170
+* -- 3057
+:= -- 2507
+add.period$ -- 167
+call.type$ -- 55
+change.case$ -- 58
+chr.to.int$ -- 0
+cite$ -- 55
+duplicate$ -- 1953
+empty$ -- 1934
+format.name$ -- 220
+if$ -- 4395
+int.to.chr$ -- 0
+int.to.str$ -- 55
+missing$ -- 485
+newline$ -- 287
+num.names$ -- 55
+pop$ -- 292
+preamble$ -- 1
+purify$ -- 0
+quote$ -- 0
+skip$ -- 333
+stack$ -- 0
+substring$ -- 1049
+swap$ -- 2020
+text.length$ -- 1
+text.prefix$ -- 0
+top$ -- 0
+type$ -- 0
+warning$ -- 0
+while$ -- 126
+width$ -- 57
+write$ -- 668
+(There was 1 warning)
